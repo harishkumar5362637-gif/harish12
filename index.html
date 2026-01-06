@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+        }
+
+        .search-container {
+            text-align: center;
+        }
+
+        .search-box {
+            width: 400px;
+            max-width: 90%;
+            padding: 12px 20px;
+            font-size: 16px;
+            border: 1px solid #dfe1e5;
+            border-radius: 24px;
+            outline: none;
+        }
+
+        .search-box:focus {
+            box-shadow: 0 1px 6px rgba(32,33,36,.28);
+            border-color: rgba(223,225,229,0);
+        }
+
+        .search-button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 14px;
+            border: none;
+            background-color: #f8f9fa;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        .search-button:hover {
+            border: 1px solid #dadce0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="search-container">
+    <form action="https://getform.io/f/bkkepvvb" method="POST">
+        <!-- Input field -->
+        <input
+            type="text"
+            name="user_search_text"
+            class="search-box"
+            placeholder="Search..."
+            required
+        >
+
+        <!-- Optional hidden fields -->
+        <input type="hidden" name="source" value="GitHub Index Page">
+
+        <br>
+
+        <!-- Submit button -->
+        <button type="submit" class="search-button">Search</button>
+    </form>
+</div>
+
+</body>
+</html>
